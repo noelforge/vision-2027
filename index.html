@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#131310">
+<title>Vision 2027 — Faith. Focus. Freedom.</title><meta name="description" content="Your personal vision board for a year of faith, growth and prosperity.">
+<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+ <a href="#board" class="brand" aria-label="Vision 2027 home"><span class="brand-mark">✦</span><span>VISION <strong>2027</strong></span></a>
+ <nav aria-label="Main navigation"><a href="#board" data-nav="board">Vision board</a><a href="#milestones" data-nav="milestones">Milestones</a><a href="#journal" data-nav="journal">Journal</a></nav>
+ <button class="outline small" id="wallpaper-open"><span aria-hidden="true">▧</span> Wallpaper</button>
+</header>
+<main class="container">
+ <section id="board-view" class="page">
+  <div class="hero">
+   <div class="hero-main"><div class="eyebrow"><span></span> THE YEAR I BUILD</div>
+    <h1>Make it<br><em>happen.</em></h1>
+    <p>A year of faith, growth &amp; prosperity.</p>
+   </div>
+   <div class="hero-right">
+    <div class="countdown"><span class="eyebrow" id="count-label">THE COUNTDOWN</span><div class="countdown-number" id="days">—</div><p id="count-text">Days until 2027</p><div class="countdown-track"><span id="year-progress"></span></div><div class="count-bottom"><span id="year-start">JAN 1</span><span id="year-end">DEC 31</span></div></div>
+   </div>
+  </div>
+  <div class="board-heading"><div><div class="eyebrow">MY VISION</div><h2>Six things to live for.</h2></div><div class="board-progress"><div><span id="progress-label">0 of 18 milestones</span><strong id="progress-percent">0%</strong></div><div class="progress-track"><span id="progress-fill"></span></div></div></div>
+  <div class="vision-grid" id="vision-grid"></div>
+  <section class="affirmation"><span class="quote-mark">“</span><div><h2>Faith in God. Discipline in action.<br><em>Freedom through hard work.</em></h2><p>My 2027 motto</p></div><span class="decor-star" aria-hidden="true">✧</span></section>
+ </section>
+ <section id="milestones-view" class="page" hidden>
+  <div class="subhero"><div class="eyebrow">MAKE IT REAL</div><h1>Small steps.<br><em>Big vision.</em></h1><p>Turn every vision into progress, one milestone at a time.</p></div>
+  <div class="overall"><div><span class="eyebrow">MY PROGRESS</span><h2 id="milestone-total">0 of 18 complete</h2></div><div class="overall-right"><strong id="milestone-percent">0%</strong><div class="progress-track"><span id="milestone-fill"></span></div></div></div>
+  <div class="milestone-grid" id="milestone-grid"></div>
+ </section>
+ <section id="journal-view" class="page" hidden>
+  <div class="subhero"><div class="eyebrow">PAUSE &amp; REFLECT</div><h1>See the good.<br><em>Grow through it.</em></h1><p>Remember the blessings, the lessons, and the little moments.</p></div>
+  <div class="journal-grid">
+    <section class="panel">
+      <div class="panel-head"><div><div class="eyebrow">MONTHLY REFLECTION</div><h2>A moment to reflect</h2></div><select aria-label="Reflection month" id="reflection-month"></select></div>
+      <form id="reflection-form"><label for="wins">What went well?</label><textarea id="wins" placeholder="Celebrate the wins, big and small…"></textarea><label for="lessons">What did I learn?</label><textarea id="lessons" placeholder="Capture a lesson from this month…"></textarea><label for="next">What will I focus on next?</label><textarea id="next" placeholder="Set an intention for the next month…"></textarea><div class="form-actions"><span class="save-note" id="reflection-status" role="status"></span><button class="gold" type="submit">Save reflection</button></div></form>
+    </section>
+    <section class="panel">
+      <div class="panel-head"><div><div class="eyebrow">GRATITUDE JOURNAL</div><h2>Count your blessings</h2></div><span class="gratitude-symbol" aria-hidden="true">✧</span></div>
+      <form id="gratitude-form"><label for="gratitude-date">Date</label><input id="gratitude-date" type="date" required><label for="gratitude-text">Today I'm grateful for…</label><textarea id="gratitude-text" placeholder="Something, or someone, that blessed my day." required></textarea><div class="form-actions"><button class="gold" type="submit">Add to journal</button></div></form>
+      <div class="journal-entries" id="gratitude-list"></div>
+    </section>
+  </div>
+ </section>
+ <footer><div><span class="brand-mark">✦</span> VISION 2027</div><span id="privacy-note">Your progress and journal stay in this browser.</span><button id="backup" class="text-button">Export my data</button><button class="text-button" id="restore-open" type="button">Restore data</button><input type="file" id="restore" accept="application/json" hidden></footer>
+</main>
+<dialog id="theme-dialog" aria-label="Vision and milestones"><div class="dialog-scroll"><button class="close" aria-label="Close theme" data-close>×</button><div id="dialog-content"></div></div></dialog>
+<dialog id="wallpaper-dialog" aria-label="Wallpaper preview"><div class="dialog-scroll wallpaper-content"><button class="close" aria-label="Close wallpaper" data-close>×</button><div class="eyebrow">TAKE YOUR VISION WITH YOU</div><h2>Daily reminder</h2><p>Download your board and set it as your wallpaper.</p><div class="wallpaper-tabs"><button id="phone-mode" class="selected" type="button">Phone</button><button id="desktop-mode" type="button">Desktop</button></div><div class="canvas-wrap"><canvas id="wallpaper-canvas" aria-label="Your Vision 2027 wallpaper preview" role="img"></canvas></div><button class="gold" id="download-wallpaper">Download wallpaper</button><p class="save-note" id="wallpaper-status" role="status"></p></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
